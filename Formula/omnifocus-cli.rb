@@ -1,7 +1,6 @@
 class OmnifocusCli < Formula
   desc "Command-line interface for OmniFocus"
   homepage "https://github.com/maxboettinger/omnifocus-cli"
-  version "0.1.0"
   license "MIT"
 
   depends_on :macos
