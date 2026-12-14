@@ -6,11 +6,11 @@ class OmnifocusCli < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/maxboettinger/omnifocus-cli/releases/download/v0.1.0/of-darwin-arm64.tar.gz"
-    sha256 "d4e4628776f12d8a642800ec97078da4fd0d0eb8225db8dd91eb8c941199786f"
+    url "https://github.com/maxboettinger/omnifocus-cli/releases/download/v0.3.0/of-darwin-arm64.tar.gz"
+    sha256 "b1ab1c3dca97361ae6bb30d7809d81236df502bcbb86685b6435868d6a9552e6"
   else
-    url "https://github.com/maxboettinger/omnifocus-cli/releases/download/v0.1.0/of-darwin-x64.tar.gz"
-    sha256 "25943f8deb9bf4e69571406ced35c104288df89f39a0b732e838db0eaecdbbbb"
+    url "https://github.com/maxboettinger/omnifocus-cli/releases/download/v0.3.0/of-darwin-x64.tar.gz"
+    sha256 "95c4e58608be22f026b55e8d3bf2b1974af377fced30ac62389aec02bff4135a"
   end
 
   def install
